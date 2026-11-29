@@ -126,8 +126,10 @@ function AssessmentPage() {
             <div className="flex-1">
               <p className="text-xs font-bold uppercase tracking-widest text-primary">Lafiya Guide</p>
               {showProgress && (
-                <p className="text-xs font-bold text-foreground mt-0.5">Step {step} of {TOTAL_QUESTIONS}</p>
-                <p className="text-xs text-muted-foreground">{ASSESSMENT_STAGES[step - 1]}</p>
+                <>
+                  <p className="text-xs font-bold text-foreground mt-0.5">Step {step} of {TOTAL_QUESTIONS}</p>
+                  <p className="text-xs text-muted-foreground">{ASSESSMENT_STAGES[step - 1]}</p>
+                </>
               )}
             </div>
             {offline && (
@@ -650,7 +652,7 @@ function DangerStep({
         <div className="mt-5 rounded-2xl bg-destructive-soft border border-destructive/30 p-4 flex items-start gap-3">
           <AlertTriangle className="h-5 w-5 text-destructive shrink-0 mt-0.5" />
           <p className="text-[13px] font-semibold text-destructive leading-snug">
-            A danger sign is selected. It may need urgent attention; review your answers and follow the urgent guidance next.
+            A danger sign is selected. These signs can be urgent. Continue to see the next step; if the person is in immediate danger, seek emergency care now.
           </p>
         </div>
       )}
@@ -1166,49 +1168,49 @@ function WhyAccordion({ level, answers }: { level: Level; answers: Answers }) {
 
 /* -------------------- Learn more articles -------------------- */
 
-type Article = { title: string; category: string; read: string; emoji: string; tint: string };
+type Article = { title: string; category: string; read: string; icon: ReactNode; tint: string };
 
 const ARTICLE_LIBRARY: Record<string, Article> = {
   fever: {
     title: "Managing Fever at Home",
     category: "Fever care",
     read: "4 min read",
-    emoji: "🌡️",
+    icon: <Thermometer className="h-7 w-7" aria-hidden="true" />,
     tint: "bg-destructive-soft",
   },
   malaria: {
     title: "Preventing Malaria This Season",
     category: "Prevention",
     read: "5 min read",
-    emoji: "🦟",
+    icon: <ShieldCheck className="h-7 w-7" aria-hidden="true" />,
     tint: "bg-primary-soft",
   },
   water: {
     title: "Safe Drinking Water at Home",
     category: "Water & sanitation",
     read: "3 min read",
-    emoji: "💧",
+    icon: <Droplets className="h-7 w-7" aria-hidden="true" />,
     tint: "bg-secondary-soft",
   },
   dehydration: {
     title: "Recognising Dehydration Early",
     category: "Warning signs",
     read: "4 min read",
-    emoji: "🥤",
+    icon: <Activity className="h-7 w-7" aria-hidden="true" />,
     tint: "bg-accent-soft",
   },
   breathing: {
     title: "When Breathing Feels Difficult",
     category: "Emergency care",
     read: "3 min read",
-    emoji: "🫁",
+    icon: <Wind className="h-7 w-7" aria-hidden="true" />,
     tint: "bg-destructive-soft",
   },
   pregnancy: {
     title: "Safe Pregnancy Checkpoints",
     category: "Mother & child",
     read: "6 min read",
-    emoji: "🤰",
+    icon: <Heart className="h-7 w-7" aria-hidden="true" />,
     tint: "bg-accent-soft",
   },
 };
@@ -1245,11 +1247,8 @@ function LearnMore({ level: _level, concern }: { level: Level; concern?: string 
             to="/library"
             className="card-elevated p-3 flex flex-col gap-3 active:scale-[0.98] transition"
           >
-            <div
-              className={`h-20 rounded-2xl grid place-items-center text-4xl ${a.tint}`}
-              aria-hidden
-            >
-              {a.emoji}
+            <div className={`h-20 rounded-2xl grid place-items-center text-primary ${a.tint}`}>
+              {a.icon}
             </div>
             <div className="min-w-0">
               <p className="text-[10px] font-bold uppercase tracking-widest text-primary">
