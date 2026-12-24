@@ -65,7 +65,7 @@ function BottomNav({ wide }: { wide?: boolean }) {
                 <span className="text-[11px] font-semibold tracking-tight">{label}</span>
                 <span
                   aria-hidden
-                  className={`absolute -top-0.5 h-1 w-6 rounded-full bg-primary transition-all duration-500 ${
+                  className={`absolute -top-0.5 h-1 w-6 rounded-full bg-brand-lime transition-all duration-500 ${
                     active ? "opacity-100 scale-100" : "opacity-0 scale-50"
                   }`}
                 />

@@ -76,7 +76,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
-      { name: "theme-color", content: "#1FA971" },
+      { name: "theme-color", content: "#18B99A" },
       { title: "CareBridge — Trusted health guidance for every family" },
       { name: "description", content: "CareBridge is an AI community health companion helping families in Northern Nigeria make informed healthcare decisions with guided assessments, medication reminders, and nearby clinic discovery." },
       { name: "author", content: "CareBridge" },
