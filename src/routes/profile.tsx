@@ -67,7 +67,7 @@ function ProfilePage() {
             <div className="relative">
               <div
                 className="h-16 w-16 rounded-full grid place-items-center text-primary-foreground text-xl font-bold shadow-soft"
-                style={{ background: "linear-gradient(135deg, var(--color-primary), oklch(0.58 0.14 165))" }}
+                style={{ background: "var(--gradient-brand)" }}
                 aria-hidden
               >
                 AI

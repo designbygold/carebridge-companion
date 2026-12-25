@@ -90,7 +90,7 @@ function LibraryPage() {
 
 function FeaturedCard({ article }: { article: typeof articles[number] }) {
   return (
-    <Link to="/library" className="block rounded-3xl overflow-hidden bg-gradient-to-br from-primary to-[#158a5c] text-white p-5 shadow-lift">
+    <Link to="/library" className="block rounded-3xl overflow-hidden bg-brand-gradient text-brand-text p-5 shadow-lift">
       <p className="text-xs font-bold uppercase tracking-wider opacity-90">Featured • {article.cat}</p>
       <h3 className="mt-2 text-xl font-extrabold leading-snug">{article.title}</h3>
       <div className="mt-4 flex items-center gap-3 text-sm opacity-90">

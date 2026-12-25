@@ -148,7 +148,7 @@ function AssessmentPage() {
               aria-valuenow={step}
             >
               <div
-                className="h-full bg-primary rounded-full transition-all duration-500 ease-out"
+                className="h-full bg-brand-gradient rounded-full transition-all duration-500 ease-out"
                 style={{ width: `${(step / TOTAL_QUESTIONS) * 100}%` }}
               />
             </div>
@@ -840,7 +840,7 @@ function ResultStep({ answers }: { answers: Answers }) {
     ? { title: "Urgent medical care", detail: "Your answers indicate that urgent professional care is the safest next step.", icon: <Siren className="h-6 w-6" />, style: "border-destructive bg-destructive-soft text-destructive" }
     : level === "yellow"
       ? { title: "Visit a healthcare facility", detail: "A qualified health worker should assess the concern soon.", icon: <Stethoscope className="h-6 w-6" />, style: "border-accent bg-accent-soft text-accent-foreground" }
-      : { title: "Home-care guidance", detail: "No immediate warning signs were reported. Keep monitoring how things change.", icon: <ShieldCheck className="h-6 w-6" />, style: "border-primary bg-primary-soft text-primary" };
+      : { title: "Home-care guidance", detail: "No immediate warning signs were reported. Keep monitoring how things change.", icon: <ShieldCheck className="h-6 w-6" />, style: "border-success bg-success-soft text-success" };
   return (
     <div className="animate-soft-in">
       <div className={`mt-3 border-l-4 p-4 ${outcome.style}`} role="status" aria-live="polite">
@@ -875,8 +875,8 @@ function ResultStep({ answers }: { answers: Answers }) {
 
 function GreenCard() {
   return (
-    <div className="mt-4 rounded-2xl p-5 bg-card border border-primary/40 animate-slide-up">
-      <div className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest bg-primary-soft text-primary rounded-full px-3 py-1">
+    <div className="mt-4 rounded-2xl p-5 bg-card border border-success/40 animate-slide-up">
+      <div className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest bg-success-soft text-success rounded-full px-3 py-1">
         <ShieldCheck className="h-3.5 w-3.5" /> Recommendation
       </div>
       <h2 className="mt-3 text-[22px] font-extrabold text-foreground leading-tight">
@@ -1083,10 +1083,10 @@ function TipRow({ children, tone = "green" }: { children: ReactNode; tone?: "gre
     <li className="flex items-start gap-2.5">
       <span
         className={`h-5 w-5 rounded-full grid place-items-center shrink-0 mt-0.5 ${
-          isGreen ? "bg-primary-soft" : "bg-white/25"
+          isGreen ? "bg-success-soft" : "bg-white/25"
         }`}
       >
-        <Check className={`h-3 w-3 ${isGreen ? "text-primary" : "text-white"}`} strokeWidth={3} />
+        <Check className={`h-3 w-3 ${isGreen ? "text-success" : "text-white"}`} strokeWidth={3} />
       </span>
       <span className={`text-[14px] ${isGreen ? "text-foreground" : "text-white/95"}`}>{children}</span>
     </li>

@@ -24,19 +24,19 @@ function MotherChildPage() {
       <PageHeader title="Mother & Child" subtitle="Care for you and your little ones" back="/home" />
 
       <section className="px-5 mb-6">
-        <div className="rounded-3xl bg-gradient-to-br from-primary to-[#158a5c] text-white p-5 shadow-lift">
+        <div className="rounded-3xl bg-brand-gradient text-brand-text p-5 shadow-lift">
           <p className="text-xs font-bold uppercase tracking-wider opacity-90">Pregnancy tracker</p>
           <div className="flex items-end justify-between mt-2">
             <div>
               <p className="text-4xl font-extrabold">Week {week}</p>
               <p className="text-sm opacity-90">Second trimester • 16 weeks to go</p>
             </div>
-            <div className="h-16 w-16 rounded-2xl bg-white/15 grid place-items-center">
+            <div className="h-16 w-16 rounded-2xl bg-foreground/10 grid place-items-center">
               <Baby className="h-8 w-8" />
             </div>
           </div>
-          <div className="mt-4 h-2 rounded-full bg-white/25 overflow-hidden">
-            <div className="h-full bg-white rounded-full" style={{ width: `${pct}%` }} />
+          <div className="mt-4 h-2 rounded-full bg-foreground/20 overflow-hidden">
+            <div className="h-full bg-foreground rounded-full" style={{ width: `${pct}%` }} />
           </div>
           <p className="mt-3 text-sm opacity-90">Baby is about the size of a mango. Focus on iron-rich foods this week.</p>
         </div>
