@@ -125,7 +125,7 @@ function Metric({ label, value, trend }: { label: string; value: string; trend: 
 
 function VaxRow({ name, who, due, status }: { name: string; who: string; due: string; status: "due" | "done" | "upcoming" }) {
   const style = {
-    due: { bg: "bg-warning", label: "Due soon" },
+    due: { bg: "bg-warning text-warning-foreground", label: "Due soon" },
     done: { bg: "bg-success", label: "Completed" },
     upcoming: { bg: "bg-secondary", label: "Upcoming" },
   }[status];
@@ -138,7 +138,7 @@ function VaxRow({ name, who, due, status }: { name: string; who: string; due: st
         <p className="font-bold text-foreground text-sm">{name}</p>
         <p className="text-xs text-muted-foreground">{who} • {due}</p>
       </div>
-      <span className={`text-[11px] font-bold text-white px-2 py-1 rounded-lg ${style.bg}`}>{style.label}</span>
+      <span className={`text-[11px] font-bold px-2 py-1 rounded-lg ${style.bg}`}>{style.label}</span>
     </div>
   );
 }

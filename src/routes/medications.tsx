@@ -29,7 +29,7 @@ const initialMeds: Med[] = [
 ];
 
 const slotConfig: Record<Slot, { label: string; icon: React.ReactNode; tone: string }> = {
-  morning: { label: "Morning", icon: <Sun className="h-4 w-4" />, tone: "bg-accent-soft text-accent-foreground" },
+  morning: { label: "Morning", icon: <Sun className="h-4 w-4" />, tone: "bg-warning-soft text-warning-foreground" },
   afternoon: { label: "Afternoon", icon: <Coffee className="h-4 w-4" />, tone: "bg-primary-soft text-primary" },
   evening: { label: "Evening", icon: <Sunset className="h-4 w-4" />, tone: "bg-secondary-soft text-secondary" },
   night: { label: "Night", icon: <Moon className="h-4 w-4" />, tone: "bg-muted text-foreground" },

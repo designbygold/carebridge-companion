@@ -105,7 +105,7 @@ function FeaturedCard({ article }: { article: typeof articles[number] }) {
 function ArticleRow({ article }: { article: typeof articles[number] }) {
   return (
     <Link to="/library" className="card-elevated p-4 flex items-center gap-3">
-      <div className="h-12 w-12 rounded-2xl bg-primary-soft text-primary grid place-items-center font-bold shrink-0">
+        <div className="h-12 w-12 rounded-2xl bg-primary-soft text-brand-deep-teal grid place-items-center font-bold shrink-0">
         {article.cat[0]}
       </div>
       <div className="flex-1 min-w-0">

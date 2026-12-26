@@ -264,14 +264,14 @@ function OptionCard({
       aria-pressed={active}
       className={`w-full tap-target rounded-2xl border-2 px-4 py-4 text-left flex items-center gap-4 transition-all ${
         active
-          ? "border-primary bg-primary-soft"
+          ? "border-brand-lime bg-accent-soft"
           : "border-border bg-card hover:border-primary/50"
       }`}
     >
       {icon && (
         <div
           className={`h-12 w-12 rounded-2xl grid place-items-center shrink-0 ${
-            active ? "bg-primary text-primary-foreground" : "bg-muted text-foreground"
+            active ? "bg-brand-lime text-brand-text" : "bg-muted text-foreground"
           }`}
         >
           {icon}
@@ -486,7 +486,7 @@ function ConcernStep({ value, onSelect }: { value?: string; onSelect: (v: string
               onClick={() => onSelect(c.v)}
               className={`tap-target min-h-28 rounded-2xl border-2 p-4 text-left flex flex-col gap-3 transition-colors ${
                 active
-                  ? "border-primary bg-primary-soft"
+                  ? "border-brand-lime bg-accent-soft"
                   : "border-border bg-card hover:border-primary/50"
               }`}
             >
@@ -568,7 +568,7 @@ function SeverityStep({
             onClick={() => onSelect(o.v)}
             className={`w-full tap-target rounded-2xl border-2 px-4 py-4 text-left flex items-center gap-4 transition-colors ${
               value === o.v
-                ? "border-primary bg-primary-soft"
+                ? "border-brand-lime bg-accent-soft"
                 : "border-border bg-card hover:border-primary/50"
             }`}
           >

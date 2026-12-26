@@ -51,13 +51,13 @@ function BottomNav({ wide }: { wide?: boolean }) {
                 to={to}
                 aria-label={label}
                 className={`relative flex flex-col items-center gap-1 py-2 rounded-2xl tap-target transition-colors duration-300 ${
-                  active ? "text-primary" : "text-muted-foreground hover:text-foreground"
+                  active ? "text-brand-deep-teal" : "text-muted-foreground hover:text-foreground"
                 }`}
                 aria-current={active ? "page" : undefined}
               >
                 <span
                   className={`grid place-items-center h-9 w-9 rounded-xl transition-all duration-300 ${
-                    active ? "bg-primary-soft scale-105" : "scale-100"
+                    active ? "bg-accent-soft scale-105" : "scale-100"
                   }`}
                 >
                   <Icon className="h-5 w-5 transition-transform duration-300" strokeWidth={active ? 2.5 : 2} />

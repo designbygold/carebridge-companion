@@ -90,7 +90,7 @@ function HomePage() {
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-background/85 sm:text-base">
               Answer a few guided questions to understand what to do next. This is health guidance, not a diagnosis.
             </p>
-      <span className="mt-5 inline-flex min-h-12 items-center gap-3 rounded-xl bg-background px-5 text-sm font-bold text-brand-deep-green transition-colors group-hover:bg-brand-champagne sm:mt-6">
+      <span className="mt-5 inline-flex min-h-12 items-center gap-3 rounded-xl bg-background px-5 text-sm font-bold text-brand-deep-teal transition-colors group-hover:bg-accent-soft sm:mt-6">
               Start a health check <ArrowRight className="h-4 w-4" />
             </span>
           </div>
